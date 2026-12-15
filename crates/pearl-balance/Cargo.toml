@@ -1,0 +1,17 @@
+[package]
+name = "pearl-balance"
+description = "Query and track account balances and credits for model houses."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+readme = "README.md"
+keywords = ["balance", "credits", "billing"]
+categories = ["development-tools"]
+
+[dependencies]
+serde_json.workspace = true
+reqwest.workspace = true
+tokio.workspace = true

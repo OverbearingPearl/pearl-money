@@ -1,0 +1,25 @@
+[package]
+name = "pearl-money"
+description = "Query model prices, discounts, and account balances."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+readme = "README.md"
+keywords = ["cli", "pricing", "balance", "llm"]
+categories = ["command-line-utilities"]
+
+[[bin]]
+name = "pearl-money"
+path = "src/main.rs"
+
+[dependencies]
+pearl-price.workspace = true
+pearl-balance.workspace = true
+pearl-provider.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+tokio.workspace = true

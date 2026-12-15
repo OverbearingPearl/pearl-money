@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.6.0"
+edition = "2024"
+rust-version = "1.89"
+license = "MIT"
+repository = "https://github.com/OverbearingPearl/pearl-money"
+authors = ["OverbearingPearl"]
+
+[workspace.dependencies]
+pearl-price = { path = "crates/pearl-price", version = "0.6.0" }
+pearl-balance = { path = "crates/pearl-balance", version = "0.6.0" }
+pearl-provider = { git = "https://github.com/OverbearingPearl/pearl-provider.git", rev = "09e64339539bc4c4be2644f1c789bee17aa6e9ec", version = "0.5.0" }
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.13", features = ["json", "stream"] }
+tokio = { version = "1", features = ["full"] }
+
+[profile.dev.package."*"]
+debug = 0
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
