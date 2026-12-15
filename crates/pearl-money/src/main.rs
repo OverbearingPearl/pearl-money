@@ -39,7 +39,8 @@ struct PriceArgs {
     /// Model id as the price snapshot names it.
     model: String,
 
-    /// House (vendor) that prices the model; derived from the base URL when omitted.
+    /// House (vendor) that prices the model; derived from the base URL
+    /// when omitted.
     #[arg(long)]
     house: Option<String>,
 
@@ -70,7 +71,8 @@ struct PriceArgs {
 
 #[derive(Debug, Args)]
 struct BalanceArgs {
-    /// House (vendor) whose balance is asked; derived from the base URL when omitted.
+    /// House (vendor) whose balance is asked; derived from the base URL
+    /// when omitted.
     #[arg(long)]
     house: Option<String>,
 
