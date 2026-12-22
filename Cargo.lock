@@ -834,7 +834,7 @@ dependencies = [
 
 [[package]]
 name = "pearl-balance"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "reqwest",
  "serde_json",
@@ -843,7 +843,7 @@ dependencies = [
 
 [[package]]
 name = "pearl-money"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "anyhow",
  "clap",
@@ -856,7 +856,7 @@ dependencies = [
 
 [[package]]
 name = "pearl-price"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "anyhow",
  "reqwest",
