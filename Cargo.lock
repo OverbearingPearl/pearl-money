@@ -834,7 +834,7 @@ dependencies = [
 
 [[package]]
 name = "pearl-balance"
-version = "0.6.2"
+version = "0.6.3"
 dependencies = [
  "reqwest",
  "serde_json",
@@ -843,7 +843,7 @@ dependencies = [
 
 [[package]]
 name = "pearl-money"
-version = "0.6.2"
+version = "0.6.3"
 dependencies = [
  "anyhow",
  "clap",
@@ -856,7 +856,7 @@ dependencies = [
 
 [[package]]
 name = "pearl-price"
-version = "0.6.2"
+version = "0.6.3"
 dependencies = [
  "anyhow",
  "reqwest",
@@ -866,8 +866,8 @@ dependencies = [
 
 [[package]]
 name = "pearl-provider"
-version = "0.5.1"
-source = "git+https://github.com/OverbearingPearl/pearl-provider.git?rev=a962c0aa888b8dab5f371e64e06d136d2c854c14#a962c0aa888b8dab5f371e64e06d136d2c854c14"
+version = "0.7.1"
+source = "git+https://github.com/OverbearingPearl/pearl-provider.git?rev=6318f436a06da1c568daada3f70b5a74d9286a3d#6318f436a06da1c568daada3f70b5a74d9286a3d"
 dependencies = [
  "serde",
  "serde_json",
