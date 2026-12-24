@@ -13,3 +13,8 @@ optional background state (`Fetcher`, `Signal`, `Slot`, `BalanceState`) that a
 live surface uses to keep the last good reading while refreshing.
 
 Part of the [PEARL](https://github.com/OverbearingPearl/pearl-agent) family.
+
+## In the family
+
+- **Built on:** nothing from PEARL.
+- **Used by:** `pearl-agent`, `pearl-money`, `pearl-ui`.

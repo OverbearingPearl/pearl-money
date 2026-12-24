@@ -39,3 +39,8 @@ evaluated against the clock of each draw (ADR 99).
 helpers used by the CLI and the agent's spend lines.
 
 Part of the [PEARL](https://github.com/OverbearingPearl/pearl-agent) family.
+
+## In the family
+
+- **Built on:** nothing from PEARL.
+- **Used by:** `pearl-agent`, `pearl-chat`, `pearl-money`, `pearl-ui`.
