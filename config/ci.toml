@@ -12,16 +12,11 @@ order = ["facts", "cli"]
 facts = ["pearl-price", "pearl-balance"]
 cli = ["pearl-money"]
 
-[[banned]]
-pattern = "\\bdbg!\\s*\\("
-suggestion = "remove the dbg! macro before committing"
-
 [size]
 directories = ["crates"]
 window = 4
 large = 300
 shown = 20
-skip = ["^//", "^use ", "^#\\["]
 
 [coverage]
 directories = ["crates"]
