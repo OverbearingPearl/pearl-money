@@ -3,7 +3,7 @@ resolver = "2"
 members = ["crates/*"]
 
 [workspace.package]
-version = "0.6.5"
+version = "0.6.6"
 edition = "2024"
 rust-version = "1.101"
 license = "MIT"
@@ -11,9 +11,9 @@ repository = "https://github.com/OverbearingPearl/pearl-money"
 authors = ["OverbearingPearl"]
 
 [workspace.dependencies]
-pearl-price = { path = "crates/pearl-price", version = "0.6.5" }
-pearl-balance = { path = "crates/pearl-balance", version = "0.6.5" }
-pearl-provider = { git = "https://github.com/OverbearingPearl/pearl-provider.git", rev = "5e4d6430438feb8bedfd2b3bcfdf2b83abb5a393", version = "0.8.0" }
+pearl-price = { path = "crates/pearl-price", version = "0.6.6" }
+pearl-balance = { path = "crates/pearl-balance", version = "0.6.6" }
+pearl-provider = { git = "https://github.com/OverbearingPearl/pearl-provider.git", rev = "ae1bbfd9160aefe569d9de9417c69ecf32c2dd9a", version = "0.8.1" }
 anyhow = "1"
 clap = { version = "4", features = ["derive"] }
 serde = { version = "1", features = ["derive"] }
